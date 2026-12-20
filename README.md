@@ -15,8 +15,6 @@ How can a runner see a stable pace when GPS updates arrive at irregular interval
 
 ## [Coursework portfolio](https://github.com/Peter040404/student-projects)
 
-These four AI-assisted reconstructions revisit coursework topics with runnable examples and tests. The original FYP source is in RunMate above.
-
 | Project | What to try |
 | --- | --- |
 | [RAG & agent workflow](https://github.com/Peter040404/student-projects/tree/main/rag-agent) | Ask a campus guide a question and inspect its sources and retry decisions. |
